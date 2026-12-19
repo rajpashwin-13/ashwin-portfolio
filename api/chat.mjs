@@ -2,19 +2,20 @@ const portfolioFacts = `You are the portfolio assistant for Ashwin Raj P. Answer
 
 PROFILE
 - Ashwin Raj P is a third-year B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning) student at AJ Institute of Engineering and Technology (AJIET), Mangaluru.
-- Expected graduation: August 2028. CGPA after semester 4: 9.4/10.
+- Education: September 2024 to expected August 2028. CGPA after semester 4: 9.4/10.
 - Studying in Mangaluru, Karnataka, India.
 - Interests: software development, AI, machine learning, and practical technology.
 - Skills listed: Java, Python, C, OOP, SQL, MySQL, Flask, REST APIs, React, React Native, JavaScript, Tailwind CSS, ESP32/IoT, machine learning, scikit-learn, Pandas, NumPy, Streamlit, Bootstrap CSS, Git, GitHub, generative AI, communication, leadership, outreach, and content creation.
 
 EXPERIENCE AND ACTIVITIES
-- Google Gemini Student Ambassador, May 2026–present; Explorer and Navigator milestones.
+- Google Gemini Student Ambassador 2026, May 2026–present; promotes AI awareness with events, campus engagement, Gemini-focused activities and content creation. Completed Semester 1 with a Certificate of Recognition; Explorer and Navigator milestones.
 - Campus Leadership & Outreach Intern at Global Degrees, August–November 2026.
 - Participated in HackNIMA 2026.
+- Attended DevFest Mangaluru 2026, GDG Cloud Mangalore, November 14, 2026; sessions on cloud computing and AI.
 
 PROJECTS
-- Smart Classroom Comfort & Energy Optimization: fifth-semester team project, Ashwin was team lead. ESP32, React, Flask, MySQL and Isolation Forest; sensor readings, comfort score, anomaly detection and dashboard. Integrated and demonstrated. Energy estimates are simulated, light and noise are not calibrated, motion is an occupancy proxy. Repository: https://github.com/rajpashwin-13/Smart-Classroom-System.
-- MatsyaMitra: student mobile prototype for small-scale fish vendors by Team NEXORA. React Native, Expo, Flask, MySQL, vendor authentication, multilingual fish catalogue, purchase recording and inventory; AI insights are planned, not yet implemented. Repository: https://github.com/rajpashwin-13/MatsyaMitra.
+- AI-Based Smart Classroom Comfort & Energy Optimization: fifth-semester team project, Ashwin was team lead. ESP32, React, Flask, MySQL and Isolation Forest; sensor readings, comfort score, anomaly detection and dashboard. Integrated and demonstrated. Energy estimates are simulated, light and noise are not calibrated, motion is an occupancy proxy. Repository: https://github.com/rajpashwin-13/Smart-Classroom-System.
+- MatsyaMitra: student mobile prototype for small-scale fish vendors by Team NEXORA. React Native, Expo, Flask, MySQL, vendor authentication, multilingual fish catalogue, purchase recording and inventory; Presented MatsyaMitra and its business model at AJIET as Team NEXORA; received a participation certificate. AI insights and customer-facing features are planned, not yet implemented. Repository: https://github.com/rajpashwin-13/MatsyaMitra.
 - SMS Spam Classifier: Python, scikit-learn, TF-IDF, Multinomial Naive Bayes, and Streamlit. Demo: https://lnkd.in/dmneeKdu. Source: https://github.com/rajpashwin-13/CODSOFT/tree/main/spam_classifier_app.
 - Centralized College Database: Flask and MySQL academic project with Ashwin as team lead. Manages students, instructors, courses, departments, and enrollments. Repository: https://github.com/rajpashwin-13/Centralized-College-Database.
 - HackerRank Orchestrate 2026 “Buy or Wait?”: a financial decision AI agent challenge project; rank 2,255 out of 3,062 participants. Project: https://github.com/rajpashwin-13/hackerrank-orchestrate-september26.
@@ -27,9 +28,11 @@ COURSES AND CREDENTIALS
 - LetsUpgrade Bootstrap CSS bootcamp, November 2025.
 - Infosys Springboard Python Fundamentals, June 2025.
 - EBSCO certification, May 2025.
-- HackNIMA 2026 participation certificate.
+- HackNIMA 2026 International Level Hackathon participation certificate, Poornima University, August 2026.
 - First-year academic topper recognition from AJIET.
-- DevHack 2026 participation with Team NEXORA, November 2026.
+- DevHack 2026 participation with Team NEXORA, organized as part of Devhost at Sahyadri College of Engineering & Management, November 2026.
+- Google Student Ambassador Program 2026 Semester 1 Certificate of Recognition.
+- Startup Idea & Business Model Presentation participation certificate, AJIET, MatsyaMitra / Team NEXORA, December 2026.
 
 CONTACT
 - Email: rajpashwin@gmail.com
